@@ -1,0 +1,49 @@
+:root {
+  --bg-deep: #050816;
+  --bg-mid: #0b1023;
+  --bg-surface: #111827;
+  --fog-purple: #2d1b69;
+  --fog-blue: #1e3a8a;
+  --bone: #e7dcc7;
+  --accent: #a78bfa;
+  --text-primary: #f8f8f8;
+
+  --font-display: "Cinzel", "Times New Roman", serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: var(--bg-deep);
+  color: var(--bone);
+  scroll-behavior: auto;
+}
+
+body {
+  overflow-x: hidden;
+  background: radial-gradient(circle at 50% 0%, var(--bg-mid) 0%, var(--bg-deep) 55%);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  max-width: none;
+  text-align: initial;
+  border: none;
+  display: block;
+}

@@ -1,0 +1,87 @@
+.app {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+}
+
+.hero {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  padding: 24px;
+  text-align: center;
+  will-change: transform, opacity;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(44px, 10vw, 128px);
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  line-height: 0.92;
+  color: var(--text-primary);
+  text-shadow:
+    0 0 48px rgba(139, 92, 246, 0.18),
+    0 0 100px rgba(45, 27, 105, 0.35);
+  will-change: transform, opacity, filter;
+}
+
+.hero-subtitle {
+  margin: clamp(22px, 3.5vw, 36px) 0 0;
+  font-family: var(--font-body);
+  font-size: clamp(11px, 1.5vw, 15px);
+  font-weight: 300;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: rgba(248, 248, 248, 0.48);
+  will-change: transform, opacity;
+}
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: clamp(28px, 6vh, 56px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-body);
+  font-size: 10px;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: rgba(248, 248, 248, 0.28);
+}
+
+.hero-scroll-line {
+  display: block;
+  width: 1px;
+  height: 48px;
+  background: linear-gradient(to bottom, transparent, rgba(167, 139, 250, 0.75));
+  animation: scrollPulse 2.8s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+  0%,
+  100% {
+    transform: scaleY(0.5);
+    opacity: 0.3;
+  }
+
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.scroll-track {
+  position: relative;
+  z-index: 1;
+  height: 900vh;
+  width: 100%;
+  pointer-events: auto;
+}
